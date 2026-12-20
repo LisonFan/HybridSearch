@@ -192,4 +192,4 @@ See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the retained license no
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)

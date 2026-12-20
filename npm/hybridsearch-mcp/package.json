@@ -2,7 +2,7 @@
   "name": "@dctwgroo/hybridsearch-mcp",
   "version": "0.0.8",
   "description": "Hybrid web search MCP server powered by ChatGPT2API, Tavily, Firecrawl, TinyFish, Exa, and Keenable",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/LisonFan/HybridSearch.git"

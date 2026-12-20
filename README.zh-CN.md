@@ -192,4 +192,4 @@ HybridSearch 参考并改编了 [Episkey-G/GrokSearch-rs](https://github.com/Epi
 
 ## 许可证
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)

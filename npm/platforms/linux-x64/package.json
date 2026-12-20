@@ -2,7 +2,7 @@
   "name": "@dctwgroo/hybridsearch-mcp-linux-x64",
   "version": "0.0.8",
   "description": "Linux x64 binary for HybridSearch MCP",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/LisonFan/HybridSearch.git"
