@@ -52,7 +52,7 @@ async fn get_bytes(client: &Client, url: &str, label: &str) -> Result<Vec<u8>> {
         .get(url)
         .header(
             reqwest::header::USER_AGENT,
-            "HybridSearch/0.1 (https://github.com/LisonFan/HybridSearch)",
+            "HybridSearch/0.1 (https://github.com/jLKmDMQk/HybridSearch)",
         )
         .send()
         .await

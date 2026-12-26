@@ -78,10 +78,10 @@ npm install -g @dctwgroo/hybridsearch-mcp
 hybrid-search --version
 ```
 
-The npm package selects the matching Linux, macOS, or Windows x64/arm64 binary automatically. You can also download an archive from [GitHub Releases](https://github.com/LisonFan/HybridSearch/releases), or build it locally:
+The npm package selects the matching Linux, macOS, or Windows x64/arm64 binary automatically. You can also download an archive from [GitHub Releases](https://github.com/jLKmDMQk/HybridSearch/releases), or build it locally:
 
 ```bash
-git clone https://github.com/LisonFan/HybridSearch.git
+git clone https://github.com/jLKmDMQk/HybridSearch.git
 cd HybridSearch
 cargo build --release --locked
 ```

@@ -146,7 +146,7 @@ async fn get_json(
         .get(endpoint)
         .header(
             reqwest::header::USER_AGENT,
-            "HybridSearch/0.1 (https://github.com/LisonFan/HybridSearch)",
+            "HybridSearch/0.1 (https://github.com/jLKmDMQk/HybridSearch)",
         )
         .header(reqwest::header::ACCEPT, "application/vnd.github+json")
         .header("X-GitHub-Api-Version", "2022-11-28");

@@ -1,11 +1,11 @@
 {
   "name": "@dctwgroo/hybridsearch-mcp-darwin-arm64",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "macOS arm64 binary for HybridSearch MCP",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/LisonFan/HybridSearch.git"
+    "url": "git+https://github.com/jLKmDMQk/HybridSearch.git"
   },
   "os": ["darwin"],
   "cpu": ["arm64"],

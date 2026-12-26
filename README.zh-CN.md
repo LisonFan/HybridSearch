@@ -78,10 +78,10 @@ npm install -g @dctwgroo/hybridsearch-mcp
 hybrid-search --version
 ```
 
-npm 包会自动选择与当前 Linux、macOS 或 Windows x64/arm64 环境匹配的二进制。也可以从 [GitHub Releases](https://github.com/LisonFan/HybridSearch/releases) 下载压缩包，或者从源码构建：
+npm 包会自动选择与当前 Linux、macOS 或 Windows x64/arm64 环境匹配的二进制。也可以从 [GitHub Releases](https://github.com/jLKmDMQk/HybridSearch/releases) 下载压缩包，或者从源码构建：
 
 ```bash
-git clone https://github.com/LisonFan/HybridSearch.git
+git clone https://github.com/jLKmDMQk/HybridSearch.git
 cd HybridSearch
 cargo build --release --locked
 ```
